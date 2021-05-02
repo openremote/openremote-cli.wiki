@@ -73,3 +73,10 @@ deploy arguments:
   --with-email          generate valid SMTP server access keys (default: False)
 ```
 
+# Scenarios
+
+## Deployment
+
+## Resources storage on S3
+
+## Manager tasks
